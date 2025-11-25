@@ -1,0 +1,2 @@
+# Entrega_Ertificacion_OCI_Foundations_Associate
+Entrega_Ertificacion_OCI_Foundations_Associate_A_1
